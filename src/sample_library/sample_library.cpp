@@ -1,4 +1,4 @@
-#include <myproject/sample_library.hpp>
+#include <test_template/sample_library.hpp>
 
 int factorial(int input) noexcept
 {
